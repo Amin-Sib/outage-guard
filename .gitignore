@@ -1,0 +1,14 @@
+# build output
+target/
+Output/
+
+# files that must not be published
+chime.mp3
+MicrosoftEdgeWebview2Setup.exe
+login.dat
+login.json
+cache.json
+log*.txt
+probe_result.txt
+browser_profile/
+*.mhtml
